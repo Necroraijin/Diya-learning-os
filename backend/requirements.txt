@@ -1,0 +1,19 @@
+# ---- Core API ----
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+httpx==0.28.1
+
+# ---- Agentic orchestration ----
+langgraph==0.2.53
+langchain-core==0.3.21
+
+# ---- RAG ----
+numpy==2.2.0
+
+# ---- LLM providers (optional at runtime; app falls back to the stub provider
+#      if these are absent or no key is configured) ----
+openai==1.57.0
+# google-cloud-aiplatform==1.74.0   # uncomment to enable the Vertex AI provider

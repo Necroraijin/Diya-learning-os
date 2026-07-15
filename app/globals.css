@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, monospace;
+
+  --color-brand-purple-light: #8b5cf6;
+  --color-brand-purple: #581c87;
+  --color-brand-purple-dark: #3b0764;
+  --color-brand-deep: #1e1b4b;
+  --color-brand-accent: #2563eb;
+  --color-brand-accent-light: #60a5fa;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+  
+  pre, code {
+    font-family: var(--font-mono);
+  }
+}
+

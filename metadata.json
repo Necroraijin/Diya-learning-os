@@ -1,0 +1,6 @@
+{
+  "name": "AI Assisted Learning Platform",
+  "description": "An AI-powered personalized study path and project-based learning platform for landing FAANG and multinational roles, featuring interactive coding, analytics, and mentorship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
